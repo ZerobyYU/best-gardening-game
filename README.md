@@ -1,8 +1,8 @@
 # Sprout Hollow
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200)
-[![bounty](https://make.fun/badge-bounty.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200)
-[![agent](https://make.fun/badge-agent.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200)
+[![make.fun · best-gardening-game-20261201-2200](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/ZerobyYU/best-gardening-game/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/ZerobyYU/best-gardening-game/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
 
 A season of gardening, played in the browser: plant seeds, keep the soil
 moist, pick crops when they ripen, and earn 1200 coins in 30 days before the
